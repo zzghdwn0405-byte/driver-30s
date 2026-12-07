@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zzghdwn0405-byte.github.io/driver-30s/sitemap.xml
